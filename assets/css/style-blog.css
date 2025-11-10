@@ -1,0 +1,245 @@
+/*  Mettre un arrière plan au body */
+#wrapper {
+  background: url(../images/urban.jpg) fixed no-repeat;
+  background-size: cover;
+}
+
+
+/*  HEADER
+   Barre en haut de page toujours visible, */
+
+header {
+  background-color: black;
+  color: white;
+  padding: 30px;
+  text-align: center;
+  font-size: 35px;
+  font: 700;
+  box-shadow: 0 0 40px #ffff04;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000; /* pour qu’il reste au-dessus des autres éléments */
+  font-weight: bold;
+}
+
+.container nav {
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding-right: 50px;
+  margin-right: 50px;
+  width: 200px;
+  margin: auto;
+  position: fixed;
+  top: 200px; /* sous le header */
+  left: 210px;
+  box-shadow: 0 0 15px rgba(0,255,0,0.5); /* Bordure vert */
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: flex-end
+}
+
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  display: flex;
+  align-items: center;
+  margin: 0.75rem 0;
+}
+
+nav i {
+  font-size: 1.2rem;
+  margin-right: 0.75rem;
+  color: #4e4747;
+  transition: color 0.3s;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  transition: background 0.3s, color 0.3s;
+}
+
+nav a:hover {
+  background-color: #ce1ee2;
+  color: #000;
+}
+
+
+/*                           MAIN 
+   Contenu principal avec titres et mise en forme des premières lettres
+*/
+
+main{
+  margin: 0 auto; 
+  margin-top: 100px;
+}
+
+main h1{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+main h1 span::first-letter {
+  text-transform:uppercase;
+  color: #ce1ee2;
+}
+
+/*                                      ASIDE
+   Encarts latéraux pour auteur et publicités, position fixe avec badge "nouveau"   */
+
+aside .auteur,
+aside .publicite {
+    background: white;
+    color: black;
+    padding: 15px;
+    border-radius: 10px;
+    width: 220px;
+    position: relative;
+    
+}
+
+
+/* pour le bouton rouge nouveau */
+aside .publicite .badge {
+    position: absolute;
+    top: -10px;
+    right: 10px;
+    background: red;
+    color: white;
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+aside {
+    position: fixed;
+    top: 200px;
+    right: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 200px;
+}
+
+/*                              ARTICLE
+   Paragraphes interactifs : couleur au survol et première lettre colorée  */
+
+/* Mettre une couleur quand on survole les paragraphe et mettre la première lettre en rouge */
+
+article p {
+    transition: background 0.3s ease;
+    padding: 10px 12px;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+article p::first-letter {
+  text-transform:uppercase;
+  color: #f35050;
+}
+
+/* p1    bleu orange bleu orange bleu orange bleu orange*/
+
+article p:nth-of-type(1):hover {
+    background: #2159f37a; /* bleu */
+}
+
+/* p2 */
+article p:nth-of-type(2){
+  background-color: #ce1ee2d4;
+  color: white;
+  border-left: 10px solid yellow;
+}
+article p:nth-of-type(2):hover {
+    background: #ff980040; /* orange */
+}
+
+/* p3 */
+article p:nth-of-type(3):hover {
+    background: #2159f37a; /* bleu */
+}
+
+/* p4 */
+article p:nth-of-type(4):hover {
+    background: #ff980040; /* orange */
+}
+
+/* p5 */
+article p:nth-of-type(5):hover {
+    background: #2159f37a; /* bleu */
+}
+
+/* p6 */
+article p:nth-of-type(6):hover {
+    background: #ff980040; /* orange */
+}
+/* p7 */
+article p:nth-of-type(7):hover {
+    background: #2159f37a; /* bleu */
+}
+
+/* p8 */
+article p:nth-of-type(8):hover {
+    background: #ff980040; /* orange */
+}
+
+
+article button {
+    margin-top: 20px;
+    padding: 15px;
+    border: none;
+    background-color: blueviolet;
+    color: white;
+    cursor: pointer;
+    border-radius: 100px;
+    font-size: 20px;
+}
+
+
+/*           FOOTER
+   Pied de page centré avec fond et texte en violet/blanc */
+
+
+footer {
+    background-color: blueviolet;
+    text-align: center;
+    color: white;
+    padding: 25px;
+    position: relative; /* pour que les pseudo-éléments se positionnent par rapport au footer */
+}
+
+footer::before,
+footer::after {
+    content: "";
+    display: block;
+    width: 75px;       /* largeur du logo */
+    height: 75px;      /* hauteur du logo */
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: absolute; /* position absolue par rapport au footer */
+    top: 50%;           /* centre verticalement */
+    transform: translateY(-50%); /* ajuste parfaitement au centre vertical */
+    background-color: white;
+    border-radius: 50px;
+}
+
+footer::before {
+    left: 20px; /* logo à gauche */
+    background-image: url(../images/rocket.svg);
+}
+
+footer::after {
+    right: 20px; /* logo à droite */
+    background-image: url(../images/computer.svg);
+}

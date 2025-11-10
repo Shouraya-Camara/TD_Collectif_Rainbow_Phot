@@ -1,0 +1,243 @@
+/*                     IMPORT DE POLICE
+   On importe la police "Lexend Giga" depuis Google Fonts et on l'applique au site   */
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Giga:wght@100..900&display=swap');
+
+
+
+
+
+body{
+    font-family: Lexend Giga;
+}
+
+
+
+/*                                          HEADER
+   Barre en haut avec fond semi-transparent, logo et liens de navigation avec effet au survol   */
+
+
+header{
+    background-color: rgba(0, 0, 0, 0.167); /* fond semi-transparent */
+}
+header .logo img{
+    max-width: 200px;
+}
+header nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 5px; /* coins arrondis pour le fond violet */
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Fond violet au survol */
+header nav a:hover {
+    background-color: #d40dd4; 
+    color: black; /* on garde le texte en noir  */
+}
+
+
+/*                      INTRO       
+couleur ajouté a un un mot en particulier                       */
+
+
+#intro{
+    background: url(../images/urban.jpg) fixed no-repeat  ;
+    height: 100vh; /* section pleine hauteur de l'écran */
+    background-size: cover;
+}
+#intro span:nth-child(1){
+    color: blue;
+}
+
+#intro span:nth-child(2){
+    color: #5bed5b;
+}
+
+#intro span:nth-child(3){
+    color: yellow;
+}
+
+#intro span:nth-child(4){
+    color: #f9b331;
+}
+
+#intro span:nth-child(5){
+    color: #fe4d4d;
+}
+
+#intro h1{
+    color: white;
+}
+
+#intro h1~p{
+    color: white;
+}
+
+
+
+/*       TEAM    
+Section équipe avec fond noir, textes et images, overlay violet au survol
+*/
+
+
+#team{
+    background-color: black;
+    background-attachment: fixed;
+}
+#team h2{
+    color: gray;
+    font-size: 35px;
+}
+
+#team .photographer {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 21px;
+    width: 400px;
+    font-weight: 400;
+}
+
+#team .photographer figure {
+    position: relative; /* pour que l'overlay se place correctement */
+    display: block;
+    overflow: hidden;
+}
+
+#team .photographer figure::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(128, 0, 128, 0); /* invisible par défaut */
+    transition: background-color 0.3s ease;
+    z-index: 1;
+}
+
+#team .photographer figure:hover::after {
+    background-color: #c90bcf37;
+}
+
+#team img{
+    border-bottom: 5px solid #c90bcf;
+}
+#team a {
+    font-size: 13px;
+}
+
+
+/*                   PORTRAITS                      */
+
+#portraits .img-wrapper{
+    background: url(../images/portrait.jpg) fixed ;
+}
+
+#portraits .wrapper{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+#portraits .wrapper p{
+    margin-bottom: 50px;
+}
+
+#portraits .button{
+    margin-top: 50vh;
+    padding: 10px;
+    text-decoration: none;
+}
+
+
+/*            OUTDOOR          *
+
+Section extérieure avec image de fond fixe et textes sur fond noir*/
+
+
+
+#outdoor .img-wrapper{
+    background: url(../images/outdoor.jpg) fixed;
+}
+#outdoor .wrapper{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: white;
+    background-color: black;
+}
+
+#outdoor .wrapper p{
+    margin-bottom: 50px;
+}
+
+#outdoor .button{
+    padding: 10px;
+    text-decoration: none;
+}
+
+
+
+/*                CONTACT         
+Formulaire avec image de fond, champs stylisés modifictaions des inputs    */
+
+
+
+#contact .img-wrapper{
+    background: url(../images/contact.jpg) fixed;
+}
+
+#contact .wrapper{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#contact .wrapper label{
+    text-transform: uppercase;
+    font-family: "Lexend Giga";
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#contact .field {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #e6e6e6;
+  padding: 10px 0;
+  font-size: 18px;
+  background: none;
+  color: #000;
+  margin-top: 50px;
+  margin-bottom: 40px; /* gère l'espace au lieu du margin-top */
+}
+
+#tel{
+    border-bottom-color: #00c853 !important;
+}
+#contact .field:focus {
+  outline: none;
+  border-bottom-color: #00c853;
+}
+
+#contact .field::placeholder {
+  color: #999;
+}
+#contact .button{
+    padding: 10px;
+}
+
+
+/*               FOOTER         */  
+
+footer{
+    background-color: violet;
+    padding: 35px;
+    margin-top: 350px;
+    text-align: center;
+}
